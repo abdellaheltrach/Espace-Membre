@@ -14,7 +14,7 @@
 <form method="post">
     <label>Email <input type="email" name="email"></label>
     <label>Mot de passe <input type="password" name="mot_de_passe"></label>
-    <div class="actions"><button class="btn">Se connecter</button><a href="register.html">Créer un compte</a></div>
+    <div class="actions"><button class="btn">Se connecter</button><a href="register.php">Créer un compte</a></div>
 </form>
 </main></div>
 </body>
