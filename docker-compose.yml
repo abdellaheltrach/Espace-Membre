@@ -25,7 +25,7 @@ services:
       - db_data:/var/lib/mysql
       - ./database/database.sql:/docker-entrypoint-initdb.d/01-database.sql:z
     healthcheck:
-      test: ["CMD-SHELL", "mysqladmin ping -h localhost -uroot -p$$MYSQL_ROOT_PASSWORD"]
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD"]
       interval: 5s
       timeout: 5s
       retries: 20
@@ -37,7 +37,8 @@ services:
     environment:
       PMA_HOST: db
     depends_on:
-      - db
+      db:
+        condition: service_healthy
 
 volumes:
   db_data:
