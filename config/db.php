@@ -10,7 +10,7 @@ $options = [
     PDO::ATTR_EMULATE_PREPARES   => false,
 ];
 try {
-    $db = new PDO("mysql:host=$HOST;dbname=$NAME;charset=utf8mb4", $USER, $PASS, $options);
+    $pdo = new PDO("mysql:host=$HOST;dbname=$NAME;charset=utf8mb4", $USER, $PASS, $options);
     
 
 } catch (PDOException $ERROR) {
