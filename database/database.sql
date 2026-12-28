@@ -1,8 +1,7 @@
 
 -- database creation
-DROP DATABASE IF EXISTS espace_membre;
-CREATE DATABASE espace_membre CHARACTER SET utf8mb4;
-USE espace_membre;
+CREATE DATABASE if NOT EXISTS espace CHARACTER SET utf8mb4;
+USE espace;
 
 CREATE TABLE formations (
     id  INT AUTO_INCREMENT PRIMARY KEY,
