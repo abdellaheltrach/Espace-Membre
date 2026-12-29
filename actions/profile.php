@@ -19,7 +19,7 @@ if (!$membre) {
 
 //get formations
 
-$formations = $pdo->prepare('SELECT id, nom FROM formations order by id')->fetchAll();
+$formations = $pdo->query('SELECT id, nom FROM formations order by id')->fetchAll();
 
 
 //get connections

@@ -10,7 +10,7 @@ if (!isset($_SESSION['memberid'])) {
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // connexions are removed by ON DELETE CASCADE
-    $pdo->prepare('DELETE FROM membres WHERE id = ?')->execute([$_SESSION['membre_id']]);
+    $pdo->prepare('DELETE FROM membres WHERE id = ?')->execute([$_SESSION['memberid']]);
     $_SESSION = [];
     session_destroy();
     header('Location: register.php');
