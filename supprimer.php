@@ -1,3 +1,8 @@
+<?php
+require_once __DIR__ . '/actions/delete.php';
+require_once __DIR__ . '/healper/functions.php';
+?>
+
 <!doctype html>
 <html lang="fr">
 <head>
