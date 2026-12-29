@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . "/../config/db.php";
 
-
+// echo 'hello';
 $errors = [];
 $formations = $pdo->query("SELECT id, nom FROM formations ORDER BY id")->fetchAll();
 
@@ -42,6 +42,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 exit;
         } catch (PDOException $e) {
             $errors[] = 'Cet email est déjà utilisé.';
+            // header('Location: ../register.php');
+
         }
 
     

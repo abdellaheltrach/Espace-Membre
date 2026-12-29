@@ -21,7 +21,7 @@ require __DIR__ . '/healper/functions.php';
 <?php if ($errors): ?>
     <div class="alert error"><ul><?php foreach ($errors as $e): ?><li><?= h($e) ?></li><?php endforeach ?></ul></div>
 <?php endif ?>
-<form novalidate method="post" action="/actions/register.php">
+<form novalidate method="post" action="">
 <div class="row">
         <label>Nom <input name="nom" value="<?= h($nom) ?>" required></label>
         <label>Prénom <input name="prenom" value="<?= h($prenom) ?>" required></label>
