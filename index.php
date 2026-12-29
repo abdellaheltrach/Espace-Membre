@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/actions/login.php';
-require __DIR__ . '/healper/functions.php';
+require_once __DIR__ . '/healper/functions.php';
 ?>
 
 <!doctype html>
