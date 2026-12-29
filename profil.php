@@ -35,7 +35,7 @@ require_once __DIR__ . '/healper/functions.php';
     <div class="actions">
         <button class="btn">Modifier</button>
         <a class="btn ghost" href="supprimer.php">Supprimer mon compte</a>
-        <a href="index.php">Se déconnecter</a>
+        <a href="./actions/logout.php">Se déconnecter</a>
     </div>
 </form>
 <h2>Dernières connexions</h2>
